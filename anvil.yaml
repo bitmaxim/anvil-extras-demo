@@ -1,0 +1,16 @@
+dependencies:
+- app_id: C6ZZPAPN4YYF5NVJ
+  version: {dev: false}
+services:
+- source: /runtime/services/tables.yml
+  client_config: {}
+  server_config: {}
+startup: {type: form, module: Main}
+package_name: Anvil_Extras_Demo
+allow_embedding: false
+name: Clone of Forum Anvil Extras Demo v.0.2.0
+runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
+metadata: {}
+startup_form: AutoRefreshDemo
+db_schema: {}
+renamed: true

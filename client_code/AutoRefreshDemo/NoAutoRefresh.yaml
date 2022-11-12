@@ -1,0 +1,49 @@
+components:
+- type: FlowPanel
+  properties: {}
+  name: flow_panel_1
+  layout_properties:
+    col_widths: {}
+    grid_position: GDQHJN,HTNNWT
+  components:
+  - type: Button
+    properties: {role: raised, align: center, tooltip: Decrease tally, border: '',
+      enabled: true, foreground: '', visible: true, text: '', font_size: null, font: '',
+      spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false, icon: 'fa:minus'}
+    name: minus_button
+    layout_properties: {grid_position: 'WYANSY,GEJTSR'}
+    event_bindings: {click: minus_button_click}
+  - type: Label
+    properties: {}
+    name: label_2
+    layout_properties: {}
+    data_bindings:
+    - {property: text, code: 'self.item[''tally'']'}
+    event_bindings: {}
+  - type: Button
+    properties: {role: raised, align: center, tooltip: Increase tally, border: '',
+      enabled: true, foreground: '', visible: true, text: '', font_size: null, font: '',
+      spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false, icon: 'fa:plus'}
+    name: plus_button
+    layout_properties: {}
+    event_bindings: {click: plus_button_click}
+  - type: Label
+    properties: {}
+    name: label_5
+    layout_properties: {grid_position: 'YBVZRV,HFMSBF'}
+    data_bindings:
+    - {property: text, code: 'f"These buttons have been clicked {self.item[''counter'']}
+        times"'}
+  - type: Button
+    properties: {role: raised, align: center, tooltip: '', border: '', enabled: true,
+      foreground: '', visible: true, text: Manual Refresh_Data_Bindings, font_size: null,
+      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false, icon: ''}
+    name: manual_button
+    layout_properties: {}
+    event_bindings: {click: manual_button_click}
+container:
+  type: ColumnPanel
+  event_bindings: {}

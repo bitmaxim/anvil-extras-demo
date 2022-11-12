@@ -1,0 +1,32 @@
+container:
+  type: ColumnPanel
+  event_bindings: {}
+  properties: {col_widths: '{}'}
+components:
+- type: RichText
+  properties: {role: null, align: left, tooltip: '', enable_slots: true, border: '',
+    foreground: '', visible: true, font_size: null, content: '#### With @auto_refreshing:',
+    font: '', spacing_above: small, spacing_below: small, data: null, background: '',
+    format: markdown}
+  name: rich_text_1
+  layout_properties: {grid_position: 'IPSIPT,YLEIVV'}
+  event_bindings: {}
+- type: form:AutoRefreshDemo.AutoRefresh
+  properties: {}
+  name: custom_1
+  layout_properties: {grid_position: 'BSOUPO,IHXPEM'}
+- type: RichText
+  properties: {role: null, align: left, tooltip: '', enable_slots: true, border: '',
+    foreground: '', visible: true, font_size: null, content: '&nbsp;
+
+      #### Without @auto_refreshing:', font: '', spacing_above: small, spacing_below: small,
+    data: null, background: '', format: markdown}
+  name: rich_text_1_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: BLOGZX,SIAWOZ
+- type: form:AutoRefreshDemo.NoAutoRefresh
+  properties: {}
+  name: custom_2
+  layout_properties: {grid_position: 'TCFYSM,JKYVTD'}
+is_package: true
