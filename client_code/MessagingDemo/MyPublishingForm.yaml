@@ -1,26 +1,20 @@
-container:
+components:
+- components:
+  - layout_properties: {grid_position: 'ASSGKI,MWTHFC'}
+    name: label_1
+    properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: subheading, spacing_above: small, spacing_below: small, text: MyPublishingForm, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {click: button_1_click}
+    layout_properties: {grid_position: 'VRMZCY,CJUOBD'}
+    name: button_1
+    properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: raised, spacing_above: small, spacing_below: small, text: Publish, tooltip: '', underline: false, visible: true}
+    type: Button
+  layout_properties: {grid_position: 'JVEZUL,ZESCTY'}
+  name: card_1
+  properties: {col_widths: '{}', role: card}
   type: ColumnPanel
+container:
   event_bindings: {}
   properties: {col_widths: '{}'}
-components:
-- type: ColumnPanel
-  properties: {role: card, col_widths: '{}'}
-  name: card_1
-  layout_properties: {grid_position: 'JVEZUL,ZESCTY'}
-  components:
-  - type: Label
-    properties: {role: subheading, align: left, tooltip: '', border: '', foreground: '',
-      visible: true, text: MyPublishingForm, font_size: null, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
-    name: label_1
-    layout_properties: {grid_position: 'ASSGKI,MWTHFC'}
-  - type: Button
-    properties: {role: raised, align: center, tooltip: '', border: '', enabled: true,
-      foreground: '', visible: true, text: Publish, font_size: null, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
-    name: button_1
-    layout_properties: {grid_position: 'VRMZCY,CJUOBD'}
-    event_bindings: {click: button_1_click}
+  type: ColumnPanel
 is_package: false

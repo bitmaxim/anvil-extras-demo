@@ -1,41 +1,34 @@
-container:
-  type: ColumnPanel
-  event_bindings: {}
 components:
-- type: FlowPanel
-  properties: {}
-  name: flow_panel_1
+- components:
+  - event_bindings: {click: minus_button_click}
+    layout_properties: {grid_position: 'WYANSY,GEJTSR'}
+    name: minus_button
+    properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: 'fa:minus', icon_align: left, italic: false, role: raised, spacing_above: small, spacing_below: small, text: '', tooltip: Decrease tally, underline: false, visible: true}
+    type: Button
+  - data_bindings:
+    - {code: 'self.item[''tally'']', property: text}
+    layout_properties: {}
+    name: label_2
+    properties: {}
+    type: Label
+  - event_bindings: {click: plus_button_click}
+    layout_properties: {}
+    name: plus_button
+    properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: 'fa:plus', icon_align: left, italic: false, role: raised, spacing_above: small, spacing_below: small, text: '', tooltip: Increase tally, underline: false, visible: true}
+    type: Button
+  - data_bindings:
+    - {code: 'f"These buttons have been clicked {self.item[''counter'']} times"', property: text}
+    layout_properties: {grid_position: 'YBVZRV,HFMSBF'}
+    name: label_5
+    properties: {}
+    type: Label
   layout_properties:
     col_widths: {}
     grid_position: GDQHJN,HTNNWT
-  components:
-  - type: Button
-    properties: {role: raised, align: center, tooltip: Decrease tally, border: '',
-      enabled: true, foreground: '', visible: true, text: '', font_size: null, font: '',
-      spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false, icon: 'fa:minus'}
-    name: minus_button
-    layout_properties: {grid_position: 'WYANSY,GEJTSR'}
-    event_bindings: {click: minus_button_click}
-  - type: Label
-    properties: {}
-    name: label_2
-    layout_properties: {}
-    data_bindings:
-    - {property: text, code: 'self.item[''tally'']'}
-  - type: Button
-    properties: {role: raised, align: center, tooltip: Increase tally, border: '',
-      enabled: true, foreground: '', visible: true, text: '', font_size: null, font: '',
-      spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false, icon: 'fa:plus'}
-    name: plus_button
-    layout_properties: {}
-    event_bindings: {click: plus_button_click}
-  - type: Label
-    properties: {}
-    name: label_5
-    layout_properties: {grid_position: 'YBVZRV,HFMSBF'}
-    data_bindings:
-    - {property: text, code: 'f"These buttons have been clicked {self.item[''counter'']}
-        times"'}
+  name: flow_panel_1
+  properties: {}
+  type: FlowPanel
+container:
+  event_bindings: {}
+  type: ColumnPanel
 is_package: true

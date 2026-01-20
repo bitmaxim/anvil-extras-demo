@@ -1,111 +1,105 @@
-is_package: true
-container:
-  type: ColumnPanel
-  event_bindings: {show: form_show}
-  properties: {col_widths: '{"QCEPUD":16}'}
 components:
-- type: ColumnPanel
-  properties: {col_widths: '{"TKTFMU":11,"KDFYPS":3,"GYHMUR":33,"XITXNH":7}'}
-  layout_properties: {grid_position: 'NJPHRM,QCEPUD'}
-  name: column_panel_1
-  components:
-  - type: DropDown
+- components:
+  - event_bindings: {change: drop_down_1_change}
+    layout_properties: {grid_position: 'SAAHBQ,MEEBWF'}
+    name: drop_down_1
     properties:
-      role: null
       align: full
-      tooltip: ''
-      placeholder: ''
-      border: ''
-      enabled: true
-      foreground: ''
-      items: [local_storage, indexed_db]
-      visible: true
-      font_size: null
-      font: ''
-      spacing_above: small
-      spacing_below: small
-      italic: false
       background: ''
       bold: false
-      underline: false
+      border: ''
+      enabled: true
+      font: ''
+      font_size: null
+      foreground: ''
       include_placeholder: false
-    layout_properties: {grid_position: 'SAAHBQ,MEEBWF'}
-    event_bindings: {change: drop_down_1_change}
-    name: drop_down_1
-  - type: TextArea
-    properties: {height: 54}
-    layout_properties: {grid_position: 'WCQICS,KONFQC'}
+      italic: false
+      items: [local_storage, indexed_db]
+      placeholder: ''
+      role: null
+      spacing_above: small
+      spacing_below: small
+      tooltip: ''
+      underline: false
+      visible: true
+    type: DropDown
+  - layout_properties: {grid_position: 'WCQICS,KONFQC'}
     name: text_area_1
-  - type: Spacer
-    properties: {height: 53}
+    properties: {height: 54}
+    type: TextArea
+  - event_bindings: {}
     layout_properties: {grid_position: 'LWRXQF,TOJXKP'}
-    event_bindings: {}
     name: spacer_1
-  - type: TextBox
-    properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: key,
-      border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
+    properties: {height: 53}
+    type: Spacer
+  - event_bindings: {change: text_box_1_change}
     layout_properties: {grid_position: 'ZHHLPF,TKTFMU'}
-    event_bindings: {change: text_box_1_change}
     name: text_box_1
-  - type: Label
-    properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-      visible: true, text: ':', font_size: null, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
+    properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: key, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - event_bindings: {}
     layout_properties: {grid_position: 'ZHHLPF,KDFYPS'}
-    event_bindings: {}
     name: label_1
-  - type: ColumnPanel
-    properties: {col_widths: '{"IPTRWY":15,"YNULLH":48,"GIRMWJ":17}'}
-    layout_properties: {grid_position: 'ZHHLPF,GYHMUR'}
-    event_bindings: {}
-    name: column_panel_2
-    components:
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: value,
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+    properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ':', tooltip: '', underline: false, visible: true}
+    type: Label
+  - components:
+    - event_bindings: {}
       layout_properties: {grid_position: 'CDYPDM,ZOSTJB'}
-      event_bindings: {}
       name: text_box_2
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '#ff0000',
-        visible: false, text: value is not a valid JSON document, font_size: null,
-        font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: value, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+      type: TextBox
+    - event_bindings: {}
       layout_properties: {grid_position: 'YYFEHM,VUKEFU'}
-      event_bindings: {}
       name: json_error_label
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'value mode:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
-      layout_properties: {grid_position: 'XRPLEU,GIRMWJ'}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '#ff0000', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: value is not a valid JSON document, tooltip: '', underline: false, visible: false}
+      type: Label
+    - layout_properties: {grid_position: 'XRPLEU,GIRMWJ'}
       name: label_2
-    - type: RadioButton
-      properties: {role: null, selected: true, align: left, tooltip: '', border: '',
-        enabled: true, foreground: '', value: string, visible: true, text: string,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, group_name: radioGroup1, underline: false}
-      layout_properties: {grid_position: 'XRPLEU,IPTRWY'}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'value mode:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'XRPLEU,IPTRWY'}
       name: radio_button_1
-    - type: RadioButton
-      properties: {role: null, selected: false, align: left, tooltip: '', border: '',
-        enabled: true, foreground: '', value: json, visible: true, text: json, font_size: null,
-        font: '', spacing_above: small, spacing_below: small, italic: false, background: '',
-        bold: false, group_name: radioGroup1, underline: false}
-      layout_properties: {grid_position: 'XRPLEU,YNULLH'}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', group_name: radioGroup1, italic: false, role: null, selected: true, spacing_above: small, spacing_below: small, text: string, tooltip: '', underline: false, value: string, visible: true}
+      type: RadioButton
+    - layout_properties: {grid_position: 'XRPLEU,YNULLH'}
       name: radio_button_2
-  - type: Button
-    properties: {role: primary-color, align: center, tooltip: '', border: '', enabled: false,
-      foreground: '', visible: true, text: 'Add
-
-        ', font_size: null, font: '', spacing_above: small, icon_align: left, spacing_below: small,
-      italic: false, background: '', bold: false, underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', group_name: radioGroup1, italic: false, role: null, selected: false, spacing_above: small, spacing_below: small, text: json, tooltip: '', underline: false, value: json, visible: true}
+      type: RadioButton
+    event_bindings: {}
+    layout_properties: {grid_position: 'ZHHLPF,GYHMUR'}
+    name: column_panel_2
+    properties: {col_widths: '{"IPTRWY":15,"YNULLH":48,"GIRMWJ":17}'}
+    type: ColumnPanel
+  - event_bindings: {click: button_1_click}
     layout_properties: {grid_position: 'ZHHLPF,XITXNH'}
-    event_bindings: {click: button_1_click}
     name: button_1
+    properties:
+      align: center
+      background: ''
+      bold: false
+      border: ''
+      enabled: false
+      font: ''
+      font_size: null
+      foreground: ''
+      icon: ''
+      icon_align: left
+      italic: false
+      role: primary-color
+      spacing_above: small
+      spacing_below: small
+      text: |
+        Add
+      tooltip: ''
+      underline: false
+      visible: true
+    type: Button
+  layout_properties: {grid_position: 'NJPHRM,QCEPUD'}
+  name: column_panel_1
+  properties: {col_widths: '{"TKTFMU":11,"KDFYPS":3,"GYHMUR":33,"XITXNH":7}'}
+  type: ColumnPanel
+container:
+  event_bindings: {show: form_show}
+  properties: {col_widths: '{"QCEPUD":16}'}
+  type: ColumnPanel
+is_package: true

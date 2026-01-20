@@ -1,27 +1,21 @@
-container:
-  type: ColumnPanel
-  event_bindings: {}
-  properties: {col_widths: '{}'}
 components:
-- type: Label
-  properties: {role: null, align: left, tooltip: '', border: '', foreground: '', visible: true,
-    text: Page 1, font_size: null, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: '', bold: false, underline: false,
-    icon: ''}
-  name: label_1
+- event_bindings: {}
   layout_properties: {grid_position: 'FWYXUJ,NDRJPU'}
-  event_bindings: {}
-- type: form:C6ZZPAPN4YYF5NVJ:PageBreak
-  properties: {}
+  name: label_1
+  properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Page 1, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties: {grid_position: 'CZSAQR,ZYEJWM'}
   name: page_break_1
-  layout_properties: {grid_position: 'CZSAQR,ZYEJWM'}
-- type: Label
-  properties: {role: null, align: left, tooltip: '', border: '', foreground: '', visible: true,
-    text: Page 2, font_size: null, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: '', bold: false, underline: false,
-    icon: ''}
-  name: label_1_copy
-  layout_properties:
+  properties: {}
+  type: form:C6ZZPAPN4YYF5NVJ:PageBreak
+- layout_properties:
     col_widths: {}
     grid_position: UKYSFY,OVVSUY
+  name: label_1_copy
+  properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Page 2, tooltip: '', underline: false, visible: true}
+  type: Label
+container:
+  event_bindings: {}
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
 is_package: true

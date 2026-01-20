@@ -1,23 +1,20 @@
-container:
-  type: ColumnPanel
-  properties: {col_widths: '{}'}
 components:
-- type: ColumnPanel
-  properties: {role: card, col_widths: '{}'}
-  name: card_1
-  layout_properties: {grid_position: 'ENABQB,PPBDQH'}
-  event_bindings: {}
-  components:
-  - type: form:PageBreakDemo.PDFTemplate
-    properties: {}
+- components:
+  - layout_properties: {grid_position: 'EEHZTH,OXIQTD'}
     name: custom_1
-    layout_properties: {grid_position: 'EEHZTH,OXIQTD'}
-- type: Button
-  properties: {role: primary-color, align: center, tooltip: '', border: '', enabled: true,
-    foreground: '', visible: true, text: Create PDF, font_size: null, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-    underline: false, icon: ''}
-  name: button_1
+    properties: {}
+    type: form:PageBreakDemo.PDFTemplate
+  event_bindings: {}
+  layout_properties: {grid_position: 'ENABQB,PPBDQH'}
+  name: card_1
+  properties: {col_widths: '{}', role: card}
+  type: ColumnPanel
+- event_bindings: {click: button_1_click}
   layout_properties: {grid_position: 'VIYBUU,OWWZVT'}
-  event_bindings: {click: button_1_click}
+  name: button_1
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: small, spacing_below: small, text: Create PDF, tooltip: '', underline: false, visible: true}
+  type: Button
+container:
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
 is_package: true
